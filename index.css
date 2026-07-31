@@ -46,3 +46,6 @@
   text-decoration: none;
   border-radius: 5px;
 }
+.p-polyguard {
+    background: linear-gradient(135deg, #0f766e, #14b8a6);
+}
